@@ -1,0 +1,11 @@
+# Python 3.12. Versions used for every result in the paper (and for the release audit).
+torch==2.14.0
+tabicl==2.2.0
+tabpfn==2.2.1
+numpy==2.5.3
+pandas==2.3.3
+scikit-learn==1.6.1
+scipy==1.18.1
+pyarrow==25.0.1      # reading OpenML parquet files in scripts/prepare_datasets.py
+matplotlib==3.11.2   # figures in scripts/summarize.py
+tqdm==4.70.1

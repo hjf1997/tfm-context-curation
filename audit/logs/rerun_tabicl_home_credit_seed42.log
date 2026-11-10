@@ -1,0 +1,71 @@
+15:54:59 INFO home_credit: ordinal-encoding 16 non-numeric column(s)
+15:54:59 INFO home_credit: train 16000, val 4000, test 5000 samples, 120 features; tabicl on mps
+15:54:59 INFO relabeling depends on: ['EXT_SOURCE_3']
+15:54:59 INFO pi=0.50: 1292 samples relabeled; untrusted class 2584 (50.0% relabeled), trusted class 13416
+pi=0.50 scoring fold 1/2:   0%|          | 0/20 [00:00<?, ?context/s]pi=0.50 scoring fold 1/2:   5%|▌         | 1/20 [00:03<00:59,  3.13s/context]pi=0.50 scoring fold 1/2:  10%|█         | 2/20 [00:05<00:48,  2.70s/context]pi=0.50 scoring fold 1/2:  15%|█▌        | 3/20 [00:08<00:44,  2.61s/context]pi=0.50 scoring fold 1/2:  20%|██        | 4/20 [00:10<00:39,  2.44s/context]pi=0.50 scoring fold 1/2:  25%|██▌       | 5/20 [00:12<00:35,  2.37s/context]pi=0.50 scoring fold 1/2:  30%|███       | 6/20 [00:14<00:32,  2.34s/context]pi=0.50 scoring fold 1/2:  35%|███▌      | 7/20 [00:17<00:30,  2.35s/context]pi=0.50 scoring fold 1/2:  40%|████      | 8/20 [00:19<00:27,  2.29s/context]pi=0.50 scoring fold 1/2:  45%|████▌     | 9/20 [00:21<00:25,  2.30s/context]pi=0.50 scoring fold 1/2:  50%|█████     | 10/20 [00:23<00:23,  2.31s/context]pi=0.50 scoring fold 1/2:  55%|█████▌    | 11/20 [00:26<00:20,  2.31s/context]pi=0.50 scoring fold 1/2:  60%|██████    | 12/20 [00:28<00:18,  2.29s/context]pi=0.50 scoring fold 1/2:  65%|██████▌   | 13/20 [00:30<00:15,  2.25s/context]pi=0.50 scoring fold 1/2:  70%|███████   | 14/20 [00:32<00:13,  2.24s/context]pi=0.50 scoring fold 1/2:  75%|███████▌  | 15/20 [00:35<00:11,  2.22s/context]pi=0.50 scoring fold 1/2:  80%|████████  | 16/20 [00:37<00:08,  2.21s/context]pi=0.50 scoring fold 1/2:  85%|████████▌ | 17/20 [00:39<00:06,  2.24s/context]pi=0.50 scoring fold 1/2:  90%|█████████ | 18/20 [00:41<00:04,  2.23s/context]pi=0.50 scoring fold 1/2:  95%|█████████▌| 19/20 [00:43<00:02,  2.22s/context]pi=0.50 scoring fold 1/2: 100%|██████████| 20/20 [00:46<00:00,  2.21s/context]pi=0.50 scoring fold 1/2: 100%|██████████| 20/20 [00:46<00:00,  2.31s/context]
+pi=0.50 scoring fold 2/2:   0%|          | 0/20 [00:00<?, ?context/s]pi=0.50 scoring fold 2/2:   5%|▌         | 1/20 [00:02<00:43,  2.29s/context]pi=0.50 scoring fold 2/2:  10%|█         | 2/20 [00:04<00:40,  2.24s/context]pi=0.50 scoring fold 2/2:  15%|█▌        | 3/20 [00:06<00:37,  2.21s/context]pi=0.50 scoring fold 2/2:  20%|██        | 4/20 [00:08<00:35,  2.20s/context]pi=0.50 scoring fold 2/2:  25%|██▌       | 5/20 [00:11<00:33,  2.24s/context]pi=0.50 scoring fold 2/2:  30%|███       | 6/20 [00:13<00:31,  2.25s/context]pi=0.50 scoring fold 2/2:  35%|███▌      | 7/20 [00:15<00:29,  2.30s/context]pi=0.50 scoring fold 2/2:  40%|████      | 8/20 [00:18<00:27,  2.27s/context]pi=0.50 scoring fold 2/2:  45%|████▌     | 9/20 [00:20<00:25,  2.31s/context]pi=0.50 scoring fold 2/2:  50%|█████     | 10/20 [00:22<00:22,  2.28s/context]pi=0.50 scoring fold 2/2:  55%|█████▌    | 11/20 [00:24<00:20,  2.26s/context]pi=0.50 scoring fold 2/2:  60%|██████    | 12/20 [00:27<00:17,  2.25s/context]pi=0.50 scoring fold 2/2:  65%|██████▌   | 13/20 [00:29<00:15,  2.23s/context]pi=0.50 scoring fold 2/2:  70%|███████   | 14/20 [00:31<00:13,  2.22s/context]pi=0.50 scoring fold 2/2:  75%|███████▌  | 15/20 [00:33<00:11,  2.21s/context]pi=0.50 scoring fold 2/2:  80%|████████  | 16/20 [00:35<00:08,  2.21s/context]pi=0.50 scoring fold 2/2:  85%|████████▌ | 17/20 [00:38<00:06,  2.21s/context]pi=0.50 scoring fold 2/2:  90%|█████████ | 18/20 [00:40<00:04,  2.17s/context]pi=0.50 scoring fold 2/2:  95%|█████████▌| 19/20 [00:42<00:02,  2.19s/context]pi=0.50 scoring fold 2/2: 100%|██████████| 20/20 [00:44<00:00,  2.19s/context]pi=0.50 scoring fold 2/2: 100%|██████████| 20/20 [00:44<00:00,  2.23s/context]
+15:56:30 INFO pi=0.50 n=100: 84 trusted + 16 untrusted per context
+15:56:42 INFO   random  cut -    draw 1: noisy-val ROC AUC 0.5299, test ROC AUC 0.5086
+15:56:54 INFO   oracle  cut -    draw 1: noisy-val ROC AUC 0.6105, test ROC AUC 0.6234
+15:57:06 INFO   curated cut 30   draw 1: noisy-val ROC AUC 0.6230, test ROC AUC 0.6093
+15:57:17 INFO   curated cut 50   draw 1: noisy-val ROC AUC 0.6755, test ROC AUC 0.6718
+15:57:29 INFO   curated cut 70   draw 1: noisy-val ROC AUC 0.6841, test ROC AUC 0.6621
+15:57:40 INFO   curated cut 90   draw 1: noisy-val ROC AUC 0.6785, test ROC AUC 0.6707
+15:57:52 INFO   random  cut -    draw 2: noisy-val ROC AUC 0.5731, test ROC AUC 0.5860
+15:58:04 INFO   oracle  cut -    draw 2: noisy-val ROC AUC 0.6118, test ROC AUC 0.6289
+15:58:16 INFO   curated cut 30   draw 2: noisy-val ROC AUC 0.6124, test ROC AUC 0.6235
+15:58:28 INFO   curated cut 50   draw 2: noisy-val ROC AUC 0.6588, test ROC AUC 0.6580
+15:58:39 INFO   curated cut 70   draw 2: noisy-val ROC AUC 0.6868, test ROC AUC 0.6719
+15:58:51 INFO   curated cut 90   draw 2: noisy-val ROC AUC 0.6643, test ROC AUC 0.6416
+15:58:51 INFO pi=0.50 n=300: 252 trusted + 48 untrusted per context
+15:59:04 INFO   random  cut -    draw 1: noisy-val ROC AUC 0.6493, test ROC AUC 0.6476
+15:59:17 INFO   oracle  cut -    draw 1: noisy-val ROC AUC 0.6502, test ROC AUC 0.6713
+15:59:30 INFO   curated cut 30   draw 1: noisy-val ROC AUC 0.6955, test ROC AUC 0.6883
+15:59:42 INFO   curated cut 50   draw 1: noisy-val ROC AUC 0.6961, test ROC AUC 0.6939
+15:59:55 INFO   curated cut 70   draw 1: noisy-val ROC AUC 0.6920, test ROC AUC 0.6984
+16:00:07 INFO   curated cut 90   draw 1: noisy-val ROC AUC 0.6738, test ROC AUC 0.6375
+16:00:20 INFO   random  cut -    draw 2: noisy-val ROC AUC 0.6814, test ROC AUC 0.6893
+16:00:32 INFO   oracle  cut -    draw 2: noisy-val ROC AUC 0.6637, test ROC AUC 0.6856
+16:00:44 INFO   curated cut 30   draw 2: noisy-val ROC AUC 0.6925, test ROC AUC 0.7090
+16:00:56 INFO   curated cut 50   draw 2: noisy-val ROC AUC 0.6994, test ROC AUC 0.7032
+16:01:09 INFO   curated cut 70   draw 2: noisy-val ROC AUC 0.6991, test ROC AUC 0.7039
+16:01:22 INFO   curated cut 90   draw 2: noisy-val ROC AUC 0.6884, test ROC AUC 0.6829
+16:01:22 INFO pi=0.50 n=500: 419 trusted + 81 untrusted per context
+16:01:35 INFO   random  cut -    draw 1: noisy-val ROC AUC 0.6573, test ROC AUC 0.6609
+16:01:49 INFO   oracle  cut -    draw 1: noisy-val ROC AUC 0.6695, test ROC AUC 0.7200
+16:02:02 INFO   curated cut 30   draw 1: noisy-val ROC AUC 0.6809, test ROC AUC 0.7063
+16:02:16 INFO   curated cut 50   draw 1: noisy-val ROC AUC 0.6932, test ROC AUC 0.6972
+16:02:29 INFO   curated cut 70   draw 1: noisy-val ROC AUC 0.6978, test ROC AUC 0.7028
+16:02:42 INFO   curated cut 90   draw 1: noisy-val ROC AUC 0.6858, test ROC AUC 0.6790
+16:02:56 INFO   random  cut -    draw 2: noisy-val ROC AUC 0.6264, test ROC AUC 0.6535
+16:03:09 INFO   oracle  cut -    draw 2: noisy-val ROC AUC 0.6913, test ROC AUC 0.6884
+16:03:22 INFO   curated cut 30   draw 2: noisy-val ROC AUC 0.6867, test ROC AUC 0.7073
+16:03:36 INFO   curated cut 50   draw 2: noisy-val ROC AUC 0.6998, test ROC AUC 0.7082
+16:03:49 INFO   curated cut 70   draw 2: noisy-val ROC AUC 0.6979, test ROC AUC 0.6988
+16:04:03 INFO   curated cut 90   draw 2: noisy-val ROC AUC 0.6905, test ROC AUC 0.6773
+16:04:03 INFO pi=0.50 n=1000: 838 trusted + 162 untrusted per context
+16:04:19 INFO   random  cut -    draw 1: noisy-val ROC AUC 0.6769, test ROC AUC 0.6895
+16:04:34 INFO   oracle  cut -    draw 1: noisy-val ROC AUC 0.6834, test ROC AUC 0.7311
+16:04:49 INFO   curated cut 30   draw 1: noisy-val ROC AUC 0.6957, test ROC AUC 0.6918
+16:05:04 INFO   curated cut 50   draw 1: noisy-val ROC AUC 0.6961, test ROC AUC 0.7042
+16:05:20 INFO   curated cut 70   draw 1: noisy-val ROC AUC 0.6998, test ROC AUC 0.7101
+16:05:35 INFO   curated cut 90   draw 1: noisy-val ROC AUC 0.6831, test ROC AUC 0.6799
+16:05:50 INFO   random  cut -    draw 2: noisy-val ROC AUC 0.6604, test ROC AUC 0.6797
+16:06:06 INFO   oracle  cut -    draw 2: noisy-val ROC AUC 0.6815, test ROC AUC 0.7160
+16:06:22 INFO   curated cut 30   draw 2: noisy-val ROC AUC 0.6955, test ROC AUC 0.7060
+16:06:38 INFO   curated cut 50   draw 2: noisy-val ROC AUC 0.6982, test ROC AUC 0.7056
+16:06:54 INFO   curated cut 70   draw 2: noisy-val ROC AUC 0.6989, test ROC AUC 0.7043
+16:07:09 INFO   curated cut 90   draw 2: noisy-val ROC AUC 0.6847, test ROC AUC 0.6821
+16:07:09 INFO pi=0.50 n=100: cut 70 -> test ROC AUC curated 0.6670, random 0.5473, oracle 0.6261
+16:07:09 INFO pi=0.50 n=300: cut 50 -> test ROC AUC curated 0.6985, random 0.6684, oracle 0.6785
+16:07:09 INFO pi=0.50 n=500: cut 70 -> test ROC AUC curated 0.7008, random 0.6572, oracle 0.7042
+16:07:09 INFO pi=0.50 n=1000: cut 70 -> test ROC AUC curated 0.7072, random 0.6846, oracle 0.7236
+16:07:09 INFO wrote <tmp>
+running: python scripts/run_experiment.py --dataset home_credit --model tabicl --seed 42 --pi 0.5
+[PASS] same rows: 48 rows
+[PASS] same context composition: trusted / untrusted / relabeled counts per context
+[PASS] metric agreement: max |difference| over all metrics 0.00e+00 (test ROC AUC 0.00e+00, noisy-val ROC AUC 0.00e+00)
+[PASS] same selected cuts: 4 (pi, n) pairs
+[PASS] pi=0.5 same relabeled samples: 1292 samples
+[PASS] pi=0.5 same scored samples and folds
+[PASS] pi=0.5 score agreement: max |difference| 0.00e+00

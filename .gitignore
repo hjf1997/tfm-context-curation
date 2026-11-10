@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.DS_Store
+# outputs of new runs (the paper's runs are in results/paper/)
+results/runs/
+results/summary/
+# datasets are not redistributed: download them with scripts/prepare_datasets.py
+# (only data/SHA256SUMS is tracked; it also covers the relabeled copies of make_noisy_dataset.py)
+data/*/
+# model checkpoints are not redistributed: download them with scripts/download_checkpoints.sh
+checkpoints/*.ckpt
+# relabeled dataset copies written by scripts/make_noisy_dataset.py
+data/*_logistic_pi*_seed*/
+data/*_random_pi*_seed*/

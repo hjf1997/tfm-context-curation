@@ -1,0 +1,31 @@
+{
+  "origin": "paper run (original research code, same protocol as scripts/run_experiment.py defaults)",
+  "model": "tabicl",
+  "dataset": "credit_default",
+  "seed": 43,
+  "pi": [
+    0.5,
+    0.7
+  ],
+  "checkpoint": "tabicl-classifier-v2-20260212.ckpt",
+  "checkpoint_sha256": "bdc7dbd5e4ff21f8f0456fcf90c6b7cdf72dbea960f2d05b19bec19f9b3d4ed0",
+  "data_sha256": {
+    "train.csv": "2597416a168ce18130eb9e0b91490fd193c5742515793bc5ce97083d630c8a01",
+    "val.csv": "5df3b99b94ab5e82a54b8eb9c098a52eaa6627dcff27946e8dffd9dbf3be4496",
+    "test.csv": "0b87c4d212143c9f706162386af422efc829e22733f2a7c1b37f0aa1a51b66d4"
+  },
+  "relabeling_features": [
+    "x6"
+  ],
+  "python": "3.12.14",
+  "platform": "macOS-27.0.1-arm64-arm-64bit",
+  "packages": {
+    "torch": "2.14.0",
+    "tabicl": "2.2.0",
+    "tabpfn": "2.2.1",
+    "numpy": "2.5.3",
+    "pandas": "2.3.3",
+    "scikit-learn": "1.6.1"
+  },
+  "note": "relabeled_pi*.csv lists the relabeled training samples; validation relabeling is recomputed by curation/noise.py with the same seeds"
+}
